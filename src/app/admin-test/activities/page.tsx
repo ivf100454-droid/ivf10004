@@ -612,6 +612,7 @@ export default function ActivitiesPage() {
     if (mode === "edit") {
       fd.append("removeMaterialPhoto", String(draft.removeMaterialPhoto));
       fd.append("removeMaterialDoc", String(draft.removeMaterialDoc));
+      fd.append("removeMaterialVideo", String(draft.materialVideoId === ""));
     }
 
     const url = mode === "edit" ? "/api/admin/activities/" + editingId : "/api/admin/activities";
